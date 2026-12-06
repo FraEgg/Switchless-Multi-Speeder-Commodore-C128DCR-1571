@@ -1,6 +1,8 @@
-ca6efadd473cf45f885064e1dcf4018c  hardware/atmega328p/CBM_drive_romswitch.328p_20MHz.hex
-26c1a626ffe14dae2df7ddd11317877c  hardware/atmega328p/CBM_drive_romswitch.ino
-216d390722515858e0a779c80688158c  hardware/atmega328p/Firmware_ATMega328P_v2.2b.mpj
+cd75bf23cd32446921498ba7eaddfce6  hardware/atmega328p/Firmware_ATMega328P_v2.3.328p_16MHz.hex
+6045a1db9abbc351a5c87b95b6f35088  hardware/atmega328p/Firmware_ATMega328P_v2.3.328p_16MHz.mpj
+ac26ceb8cdb506ce6f8d4330b4c653b5  hardware/atmega328p/Firmware_ATMega328P_v2.3.328p_20MHz.hex
+70e3d11559f91ccbb4d48f69a7c38d44  hardware/atmega328p/Firmware_ATMega328P_v2.3.328p_20MHz.mpj
+ce97bda6043b928d1ce619b4235628cc  hardware/atmega328p/Firmware_ATMega328P_v2.3.ino
 98cda9dba95b79ed766ae0e20cb10260  hardware/bom/v3.3_BOM_C128DCR-1571_512KB_CPU_THT_Speeder_DD3.kicad_pcb.csv
 301f437349a4229bb303e9e155ca46e4  hardware/bom/v3.3_BOM_C128DCR-1571_512KB_CPU_THT_Speeder_DD3.kicad_pcb.html
 ef89128f55e5530ba6da6bcd91089d01  hardware/bom/v3.3_BOM_C128DCR-1571_512KB_CPU_THT_Speeder_DD3.kicad_pcb.xls
@@ -20,9 +22,9 @@ b5548e911fd0c9e1aead3ff3c4e64282  hardware/gal/ATF16V8_PAL_Adressendecoder_V3_0P
 94761e14eabebae8913d40efe1ffe2ab  hardware/schematics/v3.3_C128DCR_1571_CIA6526_Parallel_Adapter.pdf
 e7fc4e70e0991ae9bf5f3e6e0c36c551  hardware/schematics/v3.3_C128DCR_THT_ROM_U32_Sockel_Kernal_Adapter.pdf
 a7fb94c702587d12c25520c6ababf2f1  hardware/schematics/v3.3_multi-speeder-schematic_512KB.pdf
-3465bb0fb1897d70a360b6a4d0acb923  manuals/de/MultiSpeederC128DCR-1571_Handbuch.pdf
-00d3124fa5abdd9f5eab0f6128a91987  manuals/en/MultiSpeederC128DCR-1571_Manual.pdf
-441fa726921bae293270f060ada2c97e  ms-tools/ms-tools.d64
+8f9b426f3106f2fc2a10c57a70fcc5a4  manuals/de/MultiSpeederC128DCR-1571_Handbuch.pdf
+6deaf34a460c2e2318255f9a109cb58f  manuals/en/MultiSpeederC128DCR-1571_Manual.pdf
+43c3c62704eb71669fb30e41ac0c2b3f  ms-tools/ms-tools.d64
 38eabb27f42403b83229def2080b8a9c  rom/C128DCR_KERNAL_29F040-DE.BIN
 7820ccc6b8de4a6f3b8dad44669afcf3  rom/C128DCR_KERNAL_29F040-US.BIN
 77089a7e6fac9e23b013f499bba50597  rom/C128DolphinDos26-DE.BIN
@@ -30,9 +32,9 @@ e0a1600c63ace1da02f9efba964ab291  rom/C128DolphinDos26-US.BIN
 8c762b698a093937d85322a9207e7221  rom/C128SpeedDos26-DE.bin
 f8a530c4099d7996d184750fd08ae4b7  rom/C128SpeedDos26-EN.bin
 5a21ec117f0393083159fb575ee38118  rom/C1571CRSpeedDOS26.bin
-a4d7014fcf230a757e31d140ab116485  rom/C1571_C128DCR_29F040.BIN
-947041a25c15acaa979fa87181f07ab1  rom/C1571_DOLPHINDOS26.bin
+00b06291cd6082889214e3b80be5d099  rom/C1571_C128DCR_29F040.BIN
+af51a4ce471821b8465b7565b554a60e  rom/C1571_DOLPHINDOS26.bin
 c6ea6480dfaf4fcf93cf3d4d49afa54e  rom/C64IIDolphinDos26.bin
 acb189cc23085d98e61cf103b7d548eb  rom/C64IISpeedDos26.bin
 c9275070cb936bfdb793846263e8a656  rom/C64SpeedDos26.bin
-daa5135d2a870d9708e8fcda431fd657  rom-builder/MS-ROM-Builder.html
+909e21b218ba1c50add5efed6e846e17  rom-builder/MS-ROM-Builder.html
